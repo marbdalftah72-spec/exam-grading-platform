@@ -1,0 +1,190 @@
+{
+  "id": "exam-sample",
+  "title": "General Knowledge Check",
+  "description": "Demo exam covering every question type.",
+  "subject": "mixed",
+  "passing_percent": 50.0,
+  "time_limit_minutes": 30,
+  "max_attempts": 2,
+  "shuffle_questions": false,
+  "created_at": "2026-12-20T13:58:41+00:00",
+  "tags": [
+    "demo"
+  ],
+  "total_points": 21.0,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What is the capital of France?",
+      "type": "multiple_choice",
+      "points": 2.0,
+      "choices": [
+        "Paris",
+        "London",
+        "Rome",
+        "Berlin"
+      ],
+      "correct_answer": "Paris",
+      "accepted_answers": [],
+      "tolerance": 0.0,
+      "partial_credit": true,
+      "negative_marking": 0.0,
+      "explanation": "Paris is the capital of France.",
+      "topic": "geography",
+      "difficulty": "easy",
+      "rubric": [],
+      "keywords": []
+    },
+    {
+      "id": "q2",
+      "prompt": "Select all prime numbers.",
+      "type": "multiple_select",
+      "points": 4.0,
+      "choices": [
+        "2",
+        "3",
+        "4",
+        "9"
+      ],
+      "correct_answer": [
+        "2",
+        "3"
+      ],
+      "accepted_answers": [],
+      "tolerance": 0.0,
+      "partial_credit": true,
+      "negative_marking": 0.0,
+      "explanation": "",
+      "topic": "math",
+      "difficulty": "medium",
+      "rubric": [],
+      "keywords": []
+    },
+    {
+      "id": "q3",
+      "prompt": "Water boils at 100\u00b0C at sea level.",
+      "type": "true_false",
+      "points": 1.0,
+      "choices": [],
+      "correct_answer": true,
+      "accepted_answers": [],
+      "tolerance": 0.0,
+      "partial_credit": true,
+      "negative_marking": 0.0,
+      "explanation": "",
+      "topic": "science",
+      "difficulty": "easy",
+      "rubric": [],
+      "keywords": []
+    },
+    {
+      "id": "q4",
+      "prompt": "What is 15% of 200?",
+      "type": "numeric",
+      "points": 2.0,
+      "choices": [],
+      "correct_answer": 30,
+      "accepted_answers": [],
+      "tolerance": 0.01,
+      "partial_credit": true,
+      "negative_marking": 0.0,
+      "explanation": "",
+      "topic": "math",
+      "difficulty": "easy",
+      "rubric": [],
+      "keywords": []
+    },
+    {
+      "id": "q5",
+      "prompt": "Name the process plants use to make food.",
+      "type": "short_text",
+      "points": 2.0,
+      "choices": [],
+      "correct_answer": null,
+      "accepted_answers": [
+        "photosynthesis"
+      ],
+      "tolerance": 0.0,
+      "partial_credit": true,
+      "negative_marking": 0.0,
+      "explanation": "",
+      "topic": "science",
+      "difficulty": "medium",
+      "rubric": [],
+      "keywords": [
+        "photosynthesis"
+      ]
+    },
+    {
+      "id": "q6",
+      "prompt": "Discuss one cause and one effect of deforestation.",
+      "type": "essay",
+      "points": 10.0,
+      "choices": [],
+      "correct_answer": null,
+      "accepted_answers": [],
+      "tolerance": 0.0,
+      "partial_credit": true,
+      "negative_marking": 0.0,
+      "explanation": "",
+      "topic": "environment",
+      "difficulty": "hard",
+      "rubric": [
+        {
+          "name": "content",
+          "max_points": 4.0,
+          "description": "Accuracy and completeness",
+          "levels": {
+            "excellent": 1.0,
+            "good": 0.75,
+            "fair": 0.5,
+            "poor": 0.25,
+            "missing": 0.0
+          }
+        },
+        {
+          "name": "analysis",
+          "max_points": 3.0,
+          "description": "Reasoning and evidence",
+          "levels": {
+            "excellent": 1.0,
+            "good": 0.75,
+            "fair": 0.5,
+            "poor": 0.25,
+            "missing": 0.0
+          }
+        },
+        {
+          "name": "structure",
+          "max_points": 2.0,
+          "description": "Organisation and coherence",
+          "levels": {
+            "excellent": 1.0,
+            "good": 0.75,
+            "fair": 0.5,
+            "poor": 0.25,
+            "missing": 0.0
+          }
+        },
+        {
+          "name": "language",
+          "max_points": 1.0,
+          "description": "Clarity of expression",
+          "levels": {
+            "excellent": 1.0,
+            "good": 0.75,
+            "fair": 0.5,
+            "poor": 0.25,
+            "missing": 0.0
+          }
+        }
+      ],
+      "keywords": [
+        "habitat",
+        "carbon",
+        "erosion",
+        "climate"
+      ]
+    }
+  ]
+}

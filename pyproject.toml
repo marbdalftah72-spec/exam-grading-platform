@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "exam-grading-platform"
+version = "0.1.0"
+description = "Dependency-free exam authoring, auto-grading, rubric marking, analytics and reporting platform"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Ammar" }]
+dependencies = []
+
+[project.scripts]
+exam-grading = "exam_grading.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
